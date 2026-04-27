@@ -74,8 +74,3 @@ It transforms abstract algorithms into intuitive visual experiences through para
 
 ---
 
-## 🚀 快速开始 | Getting Started
-
-### 1️⃣ 环境准备
-```bash
-pip install gradio numpy matplotlib scikit-learn pillow

@@ -6,7 +6,7 @@
 
 ---
 
-## 📌 项目简介 | Introduction
+##  项目简介 | Introduction
 
 本项目是一个基于 **Python + Gradio + scikit-learn** 开发的机器学习可视化学习平台。  
 通过“参数调节 + 实时图像反馈”的方式，将抽象的机器学习算法转化为直观、可操作的学习体验。
@@ -18,26 +18,26 @@ It transforms abstract algorithms into intuitive visual experiences through para
 
 ## ✨ 核心特点 | Key Features
 
-- 🎮 **交互式学习（Interactive Learning）**  
+-  **交互式学习（Interactive Learning）**  
   调整参数，实时观察模型变化（Adjust parameters and observe results instantly）
 
-- 📊 **多算法支持（Multiple Algorithms）**  
+-  **多算法讲解（Multiple Algorithms）**  
   分类、回归、降维（Classification, Regression, PCA）
 
-- 📉 **可视化展示（Visualization）**  
+-  **可视化展示（Visualization）**  
   决策边界、拟合曲线、降维效果
 
-- 🧠 **知识讲解 + 测评（Learning + Quiz）**  
+-  **知识讲解 + 测评（Learning + Quiz）**  
   内置算法解释与知识小测试
 
-- 👶 **零基础友好（Beginner-Friendly）**  
+-  **零基础友好（Beginner-Friendly）**  
   无需编程基础即可使用
 
 ---
 
-## 🧩 功能模块 | Modules
+##  功能模块 | Modules
 
-### 📊 分类算法实验室
+###  分类算法实验室
 - Logistic回归  
 - KNN  
 - 决策树  
@@ -46,7 +46,7 @@ It transforms abstract algorithms into intuitive visual experiences through para
 
 ---
 
-### 📈 回归算法实验室
+###  回归算法实验室
 - 线性回归  
 - Ridge / Lasso  
 - 随机森林  
@@ -55,7 +55,7 @@ It transforms abstract algorithms into intuitive visual experiences through para
 
 ---
 
-### 🔍 PCA降维实验室
+###  PCA降维实验室
 - 3D → 2D 可视化  
 - 方差解释率分析  
 👉 直观理解降维原理
